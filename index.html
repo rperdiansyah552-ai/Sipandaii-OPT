@@ -1,97 +1,12 @@
-<!doctype html>
-<html lang="id">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#153f2d">
-<title>SIPANDAI-OPT | Pekan Perlindungan Tanaman Riau 2026</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div class="ambient a1"></div><div class="ambient a2"></div>
-<header class="topbar">
- <a class="event-brand" href="#beranda"><img src="assets/logo-pekan-perlindungan-riau.webp" alt="Logo Pekan Perlindungan Tanaman Riau"><span><b>PEKAN PERLINDUNGAN<br>TANAMAN RIAU 2026</b><small>Inovasi perlindungan tanaman</small></span></a>
- <button class="mobile-menu" id="mobileMenu" aria-label="Buka menu">☰</button>
- <nav id="mainNav"><a href="#beranda" class="navlink active">Beranda</a><a href="#dashboard" class="navlink">Dashboard</a><a href="#monitoring" class="navlink">Monitoring</a><a href="#deteksi" class="navlink">Deteksi OPT</a><a href="#panduan" class="navlink">Cara Pakai</a><a href="#tentang" class="navlink">Tentang</a></nav>
- <span class="live-pill"><i></i> SISTEM WEB</span>
-</header>
-
-<main>
-<section id="beranda" class="hero section">
- <div class="hero-bg"></div><div class="hero-shade"></div>
- <div class="hero-content">
-  <div class="eyebrow"><span></span> SMART FARMING · HEALTHY CROPS</div>
-  <div class="hero-title-row"><div><h1>SIPANDAI<span>-OPT</span></h1><h2>Sistem Pemantauan dan Analisis Digital<br>Organisme Pengganggu Tumbuhan</h2></div><div class="hero-mark">🌿</div></div>
-  <p class="hero-desc">Kenali lebih dini, pantau lebih cermat, lindungi perkebunan Riau dengan dukungan teknologi digital.</p>
-  <div class="hero-actions"><a class="btn btn-lime" href="#dashboard">Jelajahi aplikasi <b>↗</b></a><a class="btn btn-glass" href="#panduan">Lihat cara penggunaan</a></div>
-  <div class="credit"><b>Oleh Rian Perdiansyah</b><span>UIN Sultan Syarif Kasim Riau</span><span>Program Studi Agroteknologi</span></div>
- </div>
- <div class="hero-float"><span class="float-icon">🌴</span><div><b>Perkebunan lebih terpantau</b><small>Informasi dalam satu dashboard</small></div><span class="float-dot"></span></div>
- <div class="hero-bottom"><span>01 / DIGITAL PLANT PROTECTION</span><span>RIAU, INDONESIA · 2026</span></div>
-</section>
-
-<section id="dashboard" class="section content-section">
- <div class="section-head"><div><div class="kicker">PUSAT INFORMASI</div><h2>Dashboard pemantauan</h2><p>Ringkasan kondisi kebun dan aktivitas pengamatan.</p></div><span class="section-index">01</span></div>
- <div class="status-banner"><div class="status-symbol">⌁</div><div><b id="connectionTitle">Belum terhubung ke perangkat sensor</b><p id="connectionText">Hubungkan sumber data pada Pengaturan Integrasi untuk menampilkan pembacaan aktual. Anda juga dapat mencatat hasil pengamatan lapangan secara manual.</p></div><span class="status-tag" id="connectionBadge">MENUNGGU DATA</span></div>
- <div class="metric-grid">
-  <article class="metric-card"><div class="metric-top"><span>Suhu udara</span><span>🌡️</span></div><strong id="tempValue">—</strong><small>°C · menunggu data sensor</small></article>
-  <article class="metric-card"><div class="metric-top"><span>Kelembapan udara</span><span>💧</span></div><strong id="humidValue">—</strong><small>% · menunggu data sensor</small></article>
-  <article class="metric-card"><div class="metric-top"><span>Kelembapan tanah</span><span>🌱</span></div><strong id="soilValue">—</strong><small>% · menunggu data sensor</small></article>
-  <article class="metric-card"><div class="metric-top"><span>Pengamatan tersimpan</span><span>📋</span></div><strong id="obsCount">0</strong><small>catatan pada perangkat ini</small></article>
- </div>
- <div class="dashboard-grid">
-  <article class="panel"><div class="panel-head"><div><span class="kicker">AKTIVITAS LAPANGAN</span><h3>Catatan pengamatan terbaru</h3></div><a href="#monitoring" class="text-link">Buka monitoring →</a></div><div id="recentList" class="empty-state"><span>🌾</span><b>Belum ada catatan pengamatan</b><small>Tambahkan observasi untuk mulai membangun riwayat kebun.</small></div></article>
-  <article class="panel pest-panel"><img src="assets/ulat-api-sawit.webp" alt="Ilustrasi ulat api pada daun dan tandan kelapa sawit"><div class="pest-overlay"><span class="kicker">WASPADA OPT</span><h3>Amati gejala, bukan sekadar dugaan.</h3><p>Dokumentasikan temuan dan pastikan identitas organisme sebelum menentukan tindakan.</p><a href="#deteksi" class="text-link light">Mulai pemeriksaan foto →</a></div></article>
- </div>
-</section>
-
-<section id="monitoring" class="section content-section alt-section">
- <div class="section-head"><div><div class="kicker">PENCATATAN LAPANGAN</div><h2>Monitoring perkebunan</h2><p>Catat pengamatan pada komoditas unggulan Riau.</p></div><span class="section-index">02</span></div>
- <div class="monitor-layout">
-  <div class="crop-visual"><img src="assets/kebun-sawit.webp" alt="Lorong perkebunan kelapa sawit"><div class="crop-caption"><span>AREA PENGAMATAN</span><b>Perkebunan Riau</b><small>Kelapa sawit · Sagu · Karet</small></div></div>
-  <form id="observationForm" class="panel observation-form">
-   <div class="panel-head"><div><span class="kicker">FORMULIR OBSERVASI</span><h3>Tambah pengamatan</h3></div><span class="form-icon">＋</span></div>
-   <label>Komoditas<select id="commodity" required><option value="Kelapa sawit">Kelapa sawit</option><option value="Sagu">Sagu</option><option value="Karet">Karet</option></select></label>
-   <div class="form-row"><label>Lokasi / blok<input id="location" placeholder="Contoh: Blok A-03" required></label><label>Tanggal pengamatan<input id="obsDate" type="date" required></label></div>
-   <label>Organisme / gejala yang ditemukan<input id="pestName" placeholder="Contoh: ulat pemakan daun / gejala belum diketahui" required></label>
-   <label>Jumlah / tingkat temuan<select id="severity"><option>Belum dinilai</option><option>Rendah</option><option>Sedang</option><option>Tinggi</option></select></label>
-   <label>Catatan lapangan<textarea id="notes" rows="3" placeholder="Tuliskan gejala, bagian tanaman terdampak, dan tindakan pengamatan..."></textarea></label>
-   <button class="btn btn-dark full" type="submit">Simpan catatan pengamatan <b>↗</b></button>
-   <small class="form-note">Catatan disimpan pada browser/perangkat yang sedang digunakan.</small>
-  </form>
- </div>
- <article class="panel history-panel"><div class="panel-head"><div><span class="kicker">ARSIP PENGAMATAN</span><h3>Riwayat lapangan</h3></div><button id="exportCsv" class="btn btn-outline">Ekspor CSV ↓</button></div><div class="table-wrap"><table><thead><tr><th>Tanggal</th><th>Komoditas</th><th>Lokasi</th><th>Temuan</th><th>Tingkat</th><th></th></tr></thead><tbody id="historyBody"><tr><td colspan="6" class="table-empty">Belum ada data. Tambahkan pengamatan pertama.</td></tr></tbody></table></div></article>
-</section>
-
-<section id="deteksi" class="section content-section">
- <div class="section-head"><div><div class="kicker">ANALISIS BERBASIS CITRA</div><h2>Deteksi dan identifikasi OPT</h2><p>Unggah foto organisme atau gejala tanaman untuk diperiksa menggunakan model AI.</p></div><span class="section-index">03</span></div>
- <div class="ai-status" id="aiStatus"><span class="ai-pulse"></span><div><b id="aiStatusTitle">Model AI belum dikonfigurasi</b><small id="aiStatusText">Tambahkan URL model Teachable Machine yang sudah dilatih pada file config.js. Tanpa model, aplikasi tidak akan mengarang hasil identifikasi.</small></div><span class="status-tag" id="aiBadge">BELUM AKTIF</span></div>
- <div class="detect-grid">
-  <div class="panel upload-panel"><div class="upload-zone" id="dropZone"><div class="upload-symbol">＋</div><h3>Masukkan foto OPT</h3><p>Tarik foto ke area ini atau pilih dari perangkat.</p><label class="btn btn-dark" for="imageInput">Pilih foto <b>↑</b></label><input id="imageInput" type="file" accept="image/*" hidden><small>Gunakan foto fokus, pencahayaan cukup, dan objek terlihat jelas.</small></div><img id="imagePreview" alt="Pratinjau foto yang diunggah" hidden><button id="runDetection" class="btn btn-lime full" disabled>Analisis foto dengan AI ↗</button><p class="form-note">Foto diproses oleh model yang dikonfigurasi. Hasil AI merupakan rekomendasi awal dan perlu diverifikasi oleh petugas/ahli tanaman.</p></div>
-  <div class="panel result-panel"><span class="kicker">HASIL PEMERIKSAAN</span><h3>Analisis citra</h3><div id="detectionResult" class="result-empty"><span>⌕</span><b>Belum ada hasil analisis</b><small>Hasil identifikasi dan tingkat keyakinan model akan muncul di sini setelah model AI aktif.</small></div><div class="reference-pests"><div><img src="assets/kutu-putih.webp" alt="Kutu putih pada permukaan daun"><span><b>Kutu putih</b><small>Contoh referensi visual</small></span></div><div><img src="assets/ulat-api-sawit.webp" alt="Ulat api pada daun sawit"><span><b>Ulat api</b><small>Contoh referensi visual</small></span></div></div></div>
- </div>
- <div class="notice"><b>Catatan ilmiah:</b> identifikasi OPT melalui AI bergantung pada kualitas dataset, variasi fase hidup, kondisi foto, dan validasi model. Jangan menggunakan hasil prediksi sebagai satu-satunya dasar tindakan pengendalian.</div>
-</section>
-
-<section id="panduan" class="section content-section alt-section">
- <div class="section-head"><div><div class="kicker">PANDUAN PENGGUNA</div><h2>Mulai gunakan SIPANDAI-OPT</h2><p>Ikuti langkah singkat untuk menjelajahi fitur aplikasi.</p></div><span class="section-index">04</span></div>
- <div class="guide-grid">
-  <article class="guide-card"><span>01</span><div class="guide-icon">▦</div><h3>Buka dashboard</h3><p>Lihat ringkasan kondisi sensor, status koneksi perangkat, dan aktivitas pengamatan terbaru.</p><a href="#dashboard">Buka dashboard →</a></article>
-  <article class="guide-card"><span>02</span><div class="guide-icon">🌱</div><h3>Catat kondisi kebun</h3><p>Pilih komoditas sawit, sagu, atau karet. Isi lokasi, gejala, dan hasil pengamatan lapangan.</p><a href="#monitoring">Isi pengamatan →</a></article>
-  <article class="guide-card"><span>03</span><div class="guide-icon">⌕</div><h3>Periksa foto OPT</h3><p>Unggah foto yang jelas. Jika model AI telah terhubung, jalankan analisis dan baca tingkat keyakinannya.</p><a href="#deteksi">Buka deteksi →</a></article>
-  <article class="guide-card"><span>04</span><div class="guide-icon">⇩</div><h3>Ekspor data</h3><p>Unduh riwayat pengamatan dalam format CSV untuk dokumentasi dan pengolahan lebih lanjut.</p><a href="#monitoring">Lihat riwayat →</a></article>
- </div>
- <div class="guide-banner"><div><span class="kicker">PENGGUNAAN YANG BERTANGGUNG JAWAB</span><h3>Deteksi dini adalah langkah awal PHT.</h3><p>Konfirmasi temuan di lapangan, pertimbangkan ambang kendali yang sesuai, dan utamakan pengendalian terpadu.</p></div><div class="banner-leaf">🌿</div></div>
-</section>
-
-<section id="tentang" class="section content-section">
- <div class="section-head"><div><div class="kicker">TENTANG INOVASI</div><h2>Teknologi untuk perkebunan yang lebih tangguh</h2><p>Satu ruang digital untuk membantu pencatatan, pemantauan, dan pemeriksaan awal OPT.</p></div><span class="section-index">05</span></div>
- <div class="about-grid"><div class="about-photo"><img src="assets/kebun-sawit.webp" alt="Perkebunan kelapa sawit di Riau"></div><div class="about-copy"><h3>SIPANDAI-OPT</h3><p>Dirancang sebagai konsep sistem pendukung pemantauan organisme pengganggu tumbuhan pada komoditas perkebunan. Aplikasi menggabungkan pencatatan lapangan, integrasi data lingkungan, dan analisis citra berbasis model AI.</p><div class="about-points"><span>✓ Pemantauan komoditas</span><span>✓ Dokumentasi gejala OPT</span><span>✓ Analisis foto dengan model terlatih</span><span>✓ Riwayat dan ekspor pengamatan</span></div><div class="author"><img src="assets/logo-pekan-perlindungan-riau.webp" alt=""><div><b>Rian Perdiansyah</b><small>UIN Sultan Syarif Kasim Riau · Prodi Agroteknologi</small></div></div></div></div>
-</section>
-
-<footer><div class="footer-brand"><img src="assets/logo-pekan-perlindungan-riau.webp" alt=""><b>PEKAN PERLINDUNGAN TANAMAN RIAU 2026</b></div><p>SIPANDAI-OPT · Sistem Pemantauan dan Analisis Digital Organisme Pengganggu Tumbuhan</p><small>Prototype aplikasi web untuk demonstrasi. Koneksi sensor dan identifikasi AI memerlukan perangkat serta model terlatih yang dikonfigurasi.</small></footer>
-</main>
-<div id="toast" role="status"></div>
-<script src="config.js"></script><script src="app.js"></script>
-</body></html>
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17452e"><title>SIPANDAI-OPT</title><link rel="stylesheet" href="style.css"></head><body>
+<aside id="side"><div class="brand">🌱 <span><b>SIPANDAI-OPT</b><small>Smart Plant Protection</small></span></div><p class="label">MENU UTAMA</p><button class="nav active" data-page="dashboard">⌂ Dashboard</button><button class="nav" data-page="monitoring">◉ Monitoring</button><button class="nav" data-page="deteksi">⌕ Deteksi OPT</button><button class="nav" data-page="peringatan">♧ Peringatan</button><button class="nav" data-page="rekomendasi">✦ Smart Recommendation</button><button class="nav" data-page="riwayat">▤ Riwayat</button><div class="sidefoot">● Mode prototype aktif<br><small>Seluruh angka adalah simulasi.</small></div></aside>
+<main><header><button id="menu">☰</button><div><small>SISTEM PEMANTAUAN TANAMAN</small><h1 id="title">Dashboard</h1></div><span class="tag">● PROTOTYPE</span></header>
+<section class="page active" id="dashboard"><div class="hero"><small>SMART FARMING · HEALTHY CROPS</small><h2>Perlindungan tanaman<br>dimulai dari deteksi dini.</h2><p>Pantau kondisi lingkungan dan indikasi OPT dalam satu dashboard.</p><div class="heroicon">🌴 📡</div></div><div class="heading"><div><h3>Ringkasan kondisi</h3><small>Stasiun pemantauan contoh · <span id="date"></span></small></div><button id="refresh" class="outline">↻ Perbarui simulasi</button></div>
+<div class="grid four"><article class="metric">🌡️ Suhu udara<strong id="temp">29,4</strong><b>°C</b><small>DATA SIMULASI</small></article><article class="metric">💧 Kelembapan udara<strong id="hum">78</strong><b>%</b><small>DATA SIMULASI</small></article><article class="metric">🌱 Kelembapan tanah<strong id="soil">62</strong><b>%</b><small>DATA SIMULASI</small></article><article class="metric">🐛 Serangga terpantau<strong id="bugs">12</strong><b>ekor</b><small>DATA SIMULASI</small></article></div>
+<div class="grid two"><article class="card"><h3>Aktivitas pemantauan</h3><p>Contoh jumlah serangga pada perangkap</p><div class="row">Perangkap A <b id="a">7 ekor</b></div><div class="bar"><i id="ba" style="width:70%"></i></div><div class="row">Perangkap B <b id="b">5 ekor</b></div><div class="bar"><i id="bb" style="width:50%"></i></div><small>Data perangkap simulasi; data aktual memerlukan kamera dan perangkat perangkap.</small></article><article class="card warning"><h3>🔔 Notifikasi pemantauan</h3><span class="badge">PERLU DICEK</span><h4>Indikasi peningkatan serangga</h4><p>Jumlah contoh tangkapan Perangkap A lebih tinggi. Periksa perangkap dan tanaman untuk memastikan jenis OPT.</p><button class="link" data-go="peringatan">Lihat detail →</button></article></div><div class="note"><b>Ingat prinsip PHT</b><p>Hasil deteksi menjadi dasar pemeriksaan dan keputusan, bukan perintah otomatis untuk menyemprot.</p></div></section>
+<section class="page" id="monitoring"><h2>Pemantauan perkebunan</h2><p>Pilih komoditas dan stasiun pemantauan.</p><div class="card controls"><label>Komoditas<select id="crop"><option>Kelapa sawit</option><option>Sagu</option><option>Karet</option></select></label><label>Stasiun<select><option>Stasiun Pemantauan 01</option><option>Stasiun Pemantauan 02</option></select></label></div><div class="grid three"><article class="metric">🌡️ Suhu<strong class="sameTemp">29,4</strong><b>°C</b><small>SIMULASI</small></article><article class="metric">💧 Kelembapan udara<strong class="sameHum">78</strong><b>%</b><small>SIMULASI</small></article><article class="metric">🌱 Kelembapan tanah<strong class="sameSoil">62</strong><b>%</b><small>SIMULASI</small></article></div><article class="card"><h3>Alur pengiriman data</h3><div class="steps"><div>① <b>Sensor</b><small>Mengukur kondisi</small></div><div>② <b>ESP32</b><small>Mengolah data</small></div><div>③ <b>Internet</b><small>Mengirim data</small></div><div>④ <b>Aplikasi</b><small>Menampilkan hasil</small></div></div></article><p class="disclaimer">Nilai pada halaman ini adalah simulasi. Data aktual memerlukan sensor, mikrokontroler, koneksi internet, server, dan integrasi aplikasi.</p></section>
+<section class="page" id="deteksi"><h2>Deteksi dan identifikasi OPT</h2><p>Unggah foto untuk mencoba alur demonstrasi identifikasi.</p><div class="grid two"><article class="card center"><div class="big">📷</div><h3>Unggah foto tanaman atau serangga</h3><p>Pilih foto yang jelas dan fokus pada objek.</p><input type="file" id="photo" accept="image/*"><img id="preview" alt="Pratinjau foto"><button id="analyze" disabled>Jalankan simulasi identifikasi</button></article><article class="card"><h3>Hasil identifikasi</h3><div id="result" class="result">🔍<br>Belum ada foto dianalisis.<small>Hasil demonstrasi akan muncul di sini.</small></div></article></div><p class="disclaimer">Fitur ini belum menjalankan model AI. Tombol hanya mensimulasikan alur hasil; identifikasi OPT nyata memerlukan model AI terlatih dan validasi ahli.</p></section>
+<section class="page" id="peringatan"><h2>Peringatan dan tindak lanjut</h2><article class="card"><span class="badge">SIMULASI · PERLU VERIFIKASI</span><h3>Indikasi peningkatan tangkapan — Perangkap A</h3><p>Periksa perangkap, dokumentasikan serangga, amati gejala kerusakan, konfirmasi jenis OPT, lalu tentukan pengendalian berdasarkan prinsip PHT.</p></article><article class="card"><h3>Empat prinsip pengendalian</h3><div class="grid four principles"><div>🦠<b>Biologis</b><small>Manfaatkan musuh alami.</small></div><div>✂️<b>Mekanis</b><small>Ambil bagian terserang.</small></div><div>🌿<b>Kultur teknis</b><small>Atur praktik budidaya.</small></div><div>🧴<b>Kimiawi</b><small>Pestisida secara bijak.</small></div></div></article></section>
+<section class="page" id="rekomendasi"><div class="recommend-hero"><span>✦ SMART RECOMMENDATION</span><h2>Rekomendasi Pengendalian OPT</h2><p>Pilih komoditas dan organisme pengganggu yang ingin ditinjau. SIPANDAI-OPT akan menampilkan langkah pemeriksaan dan opsi pengendalian berdasarkan prinsip Pengendalian Hama Terpadu (PHT).</p></div><article class="card recommendation-form"><div class="grid two"><label>Komoditas<select id="recCrop"><option value="sawit">Kelapa sawit</option><option value="sagu">Sagu</option><option value="karet">Karet</option></select></label><label>OPT / kondisi yang diamati<select id="recPest"><option value="ulat">Ulat pemakan daun (contoh: ulat api)</option><option value="kutu">Kutu putih</option><option value="penggerek">Gejala penggerek batang / pucuk</option><option value="sehat">Belum ditemukan gejala OPT</option></select></label></div><button id="getRecommendation">Tampilkan rekomendasi →</button></article><div id="recommendationResult" class="card recommendation-output"><div class="recommend-empty">🌱<h3>Siap membantu menentukan langkah berikutnya</h3><p>Pilih komoditas dan kondisi pengamatan, lalu tekan tombol rekomendasi.</p></div></div><div class="note"><b>Catatan penggunaan</b><p>Rekomendasi ini bersifat panduan awal edukatif, bukan diagnosis otomatis. Pastikan identitas OPT dan tingkat serangan melalui pengamatan lapangan atau petugas perlindungan tanaman. Pilihan pengendalian harus disesuaikan dengan kondisi setempat dan prinsip PHT.</p></div></section>
+<section class="page" id="riwayat"><h2>Riwayat pemantauan</h2><article class="card"><div class="heading"><h3>Catatan demonstrasi</h3><button id="add" class="outline">＋ Tambah simulasi</button></div><div class="tablewrap"><table><thead><tr><th>Waktu</th><th>Komoditas</th><th>Suhu</th><th>OPT tertangkap</th><th>Status</th></tr></thead><tbody id="history"><tr><td>Hari ini, 09.00</td><td>Kelapa sawit</td><td>29,4°C</td><td>12</td><td>Periksa*</td></tr><tr><td>Kemarin, 09.00</td><td>Karet</td><td>28,8°C</td><td>6</td><td>Normal*</td></tr></tbody></table></div><small>*Status hanya contoh, bukan diagnosis atau ambang biologis.</small></article></section>
+<footer>SIPANDAI-OPT · Prototype konsep inovasi perlindungan tanaman<br><small>Data simulasi. Pengaktifan data nyata memerlukan perangkat dan integrasi sistem.</small></footer></main><div id="toast"></div><script src="app.js"></script></body></html>
